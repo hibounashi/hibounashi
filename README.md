@@ -1,82 +1,122 @@
 <div align="center">
 
-# 👋 Hi, I'm Hiba Nehili
+<img src="./assets/banner.svg" alt="Hiba Nehili — AI & Data Science Engineer" width="100%"/>
 
-![Role](https://img.shields.io/badge/AI%20%26%20Data%20Science-Engineer-2447D6?style=for-the-badge&logo=python&logoColor=white)
-![Location](https://img.shields.io/badge/ESTIN%20Bejaia-Algeria%20🇩🇿-7F52FF?style=for-the-badge)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=8FB4FF&center=true&vCenter=true&width=700&lines=Machine+Learning+%26+Deep+Learning;Fine-tuning+Language+Models;ML+Pipelines+%26+AI+Platforms;Kaggle+competitor;Open+to+AI%2FML+engineering+roles" alt="Typing animation"/></a>
 
-**🧠 Machine Learning &nbsp;•&nbsp; 🗣️ Language Models &nbsp;•&nbsp; 🌐 AI Platforms &nbsp;•&nbsp; 🏆 Kaggle**
+<br/>
 
-<a href="https://linkedin.com/in/hibanehili"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.kaggle.com/hibounashi"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-<a href="mailto:nehili.hiba.business@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://hibounashi.github.io"><img src="https://img.shields.io/badge/Portfolio-7F52FF?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://hibounashi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-2447D6?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://linkedin.com/in/hibanehili"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.kaggle.com/hibounashi"><img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+<a href="mailto:nehili.hiba.business@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
-## 👩‍💻 About Me
+## ⚡ Who I am
 
-> 🎓 Graduate **AI & Data Science Engineer** from **ESTIN, Bejaia (Algeria)**
+Graduate **AI & Data Science Engineer** from **ESTIN, Bejaia 🇩🇿**. I take models from experiment to working product, and I care about the whole path: data, training, evaluation, and the app around it.
 
-I take models from experiment to working product. I enjoy the whole path: data, training, evaluation, and the app around it.
+```python
+class Hiba:
+    role      = "AI & Data Science Engineer"
+    focus     = ["Machine Learning", "Deep Learning"]
+    specialty = "Fine-tuning language models"
+    builds    = ["ML pipelines", "AI platforms"]
+    competes  = "Kaggle"
+    looking_for = "AI/ML engineering roles with real-world impact"
+```
 
-| 🔎 What | 💡 Details |
-|---|---|
-| 🧠 **Focus** | Machine learning and deep learning |
-| 🗣️ **Specialty** | Fine-tuning language models |
-| 🔧 **Build** | ML pipelines and AI platforms |
-| 🏆 **Compete** | ML challenges on [Kaggle](https://www.kaggle.com/hibounashi) |
-| 🎯 **Looking for** | AI/ML engineering roles with real-world impact |
+<br/>
 
----
-
-## 🛠️ Tech Stack
-
-**🧪 AI & Machine Learning**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-**🌐 Platforms & Backend**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**⚙️ Tools & Languages**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
----
-
-## 🤝 Let's Connect
-
-I'm open to AI and ML engineering opportunities. Feel free to reach out:
-
-- 📫 **Email:** [nehili.hiba.business@gmail.com](mailto:nehili.hiba.business@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/hibanehili](https://linkedin.com/in/hibanehili)
-- 🏆 **Kaggle:** [kaggle.com/hibounashi](https://www.kaggle.com/hibounashi)
+## 🧰 Arsenal
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/hibounashi?style=for-the-badge&logo=github&color=2447D6)
+<table>
+<tr>
+<td align="center" width="180"><b>🧪 AI / ML</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy&theme=dark" alt="AI/ML"/></td>
+</tr>
+<tr>
+<td align="center"><b>🌐 Platforms & backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=flask,docker,mysql,sqlite&theme=dark" alt="Backend"/></td>
+</tr>
+<tr>
+<td align="center"><b>⚙️ Tools & languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,linux,bash,c,kotlin,html,css&theme=dark" alt="Tools"/></td>
+</tr>
+</table>
 
-✨ *Thanks for visiting my profile!* ✨
+<sub>Also: Streamlit · Plotly · Postman</sub>
+
+</div>
+
+<br/>
+
+## 🚀 Featured projects
+
+<!-- Replace the placeholders. One line each: what it does + a result (metric, rank, users). -->
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧠 Project one
+One line on the problem it solves and the result you got.
+
+`PyTorch` `Transformers`
+
+**[View repo →](https://github.com/hibounashi/REPO)**
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 Project two
+One line on the problem it solves and the result you got.
+
+`Flask` `Docker`
+
+**[View repo →](https://github.com/hibounashi/REPO)**
+
+</td>
+<td width="33%" valign="top">
+
+### 🏆 Project three
+One line on the problem it solves and the result you got.
+
+`scikit-learn` `Kaggle`
+
+**[View repo →](https://github.com/hibounashi/REPO)**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 📊 Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hibounashi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=hibounashi&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hibounashi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top languages"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hibounashi&theme=react-dark&hide_border=true&bg_color=0d1117&color=8fb4ff&line=7f52ff&point=22d3ee&area=true" alt="Contribution graph" width="100%"/>
+
+</div>
+
+<br/>
+
+## 🤝 Let's build something
+
+I'm open to AI and ML engineering opportunities. The fastest way to reach me is **[nehili.hiba.business@gmail.com](mailto:nehili.hiba.business@gmail.com)**, or find me on [LinkedIn](https://linkedin.com/in/hibanehili) and [Kaggle](https://www.kaggle.com/hibounashi).
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=gradient&customColorList=12,20,24&section=footer" width="100%" alt=""/>
 
 </div>
