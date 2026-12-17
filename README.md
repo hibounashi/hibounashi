@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hiba Nehili — AI & Data Science Engineer, open to work" width="100%"/>
+<h1>Hiba Nehili</h1>
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=8FB4FF&center=true&vCenter=true&width=720&lines=I+take+language+models+from+experiment+to+product;Machine+Learning+%26+Deep+Learning;Fine-tuning+Language+Models;ML+Pipelines+%26+AI+Platforms;Open+to+AI%2FML+engineering+roles" alt="Typing animation"/></a>
+<p><strong>AI &amp; Data Science Engineer</strong><br/>I take language models from experiment to product</p>
+
+<p>🟢 Open to AI/ML engineering roles</p>
 
 <br/>
 
