@@ -1,91 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Hiba Nehili, AI and Data Science Engineer" xmlns:c2pa="http://c2pa.org/manifest">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.55" stop-color="#121a3a"/>
-      <stop offset="1" stop-color="#1c1147"/>
-    </linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6ea8ff"/>
-      <stop offset="0.5" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#22d3ee"/>
-    </linearGradient>
-    <radialGradient id="glow1" cx="0.8" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#7f52ff" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#7f52ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="0.1" cy="0.9" r="0.5">
-      <stop offset="0" stop-color="#2447d6" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#2447d6" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
-    </pattern>
-    <style>
-      .node { fill:#8fb4ff; animation: pulse 3s ease-in-out infinite; }
-      .n2 { animation-delay:.6s } .n3 { animation-delay:1.2s } .n4 { animation-delay:1.8s } .n5 { animation-delay:2.4s }
-      @keyframes pulse { 0%,100%{opacity:.25; r:3} 50%{opacity:1; r:5.5} }
-      .link { stroke:#7f9cff; stroke-opacity:.35; stroke-width:1.2; stroke-dasharray:6 8; animation: flow 4s linear infinite; }
-      @keyframes flow { to { stroke-dashoffset:-56 } }
-      .title { font: 800 76px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill:url(#name); letter-spacing:-1px; animation: rise 1.2s ease-out both; }
-      .sub { font: 600 24px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill:#c7d2fe; letter-spacing:6px; animation: rise 1.2s .25s ease-out both; }
-      .tag { font: 500 18px 'Courier New', monospace; fill:#8fb4ff; animation: rise 1.2s .5s ease-out both; }
-      .cursor { animation: blink 1s steps(1) infinite; }
-      @keyframes blink { 50% { opacity:0 } }
-      @keyframes rise { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:none } }
-      .bar { stroke:url(#name); stroke-width:4; stroke-linecap:round; stroke-dasharray:420; stroke-dashoffset:420; animation: draw 1.6s .6s ease-out forwards; }
-      @keyframes draw { to { stroke-dashoffset:0 } }
-    </style>
-  </defs>
+<div align="center">
 
-  <rect width="1200" height="340" fill="url(#bg)"/>
-  <rect width="1200" height="340" fill="url(#grid)"/>
-  <rect width="1200" height="340" fill="url(#glow1)"/>
-  <rect width="1200" height="340" fill="url(#glow2)"/>
+<img src="./assets/banner.svg" alt="Hiba Nehili — AI & Data Science Engineer, open to work" width="100%"/>
 
-  <!-- neural network, right side -->
-  <g>
-    <line class="link" x1="780" y1="70"  x2="900" y2="40"/>
-    <line class="link" x1="780" y1="70"  x2="900" y2="130"/>
-    <line class="link" x1="780" y1="170" x2="900" y2="130"/>
-    <line class="link" x1="780" y1="170" x2="900" y2="220"/>
-    <line class="link" x1="780" y1="270" x2="900" y2="220"/>
-    <line class="link" x1="780" y1="270" x2="900" y2="300"/>
-    <line class="link" x1="900" y1="40"  x2="1020" y2="90"/>
-    <line class="link" x1="900" y1="130" x2="1020" y2="90"/>
-    <line class="link" x1="900" y1="130" x2="1020" y2="190"/>
-    <line class="link" x1="900" y1="220" x2="1020" y2="190"/>
-    <line class="link" x1="900" y1="220" x2="1020" y2="260"/>
-    <line class="link" x1="900" y1="300" x2="1020" y2="260"/>
-    <line class="link" x1="1020" y1="90"  x2="1130" y2="140"/>
-    <line class="link" x1="1020" y1="190" x2="1130" y2="140"/>
-    <line class="link" x1="1020" y1="190" x2="1130" y2="220"/>
-    <line class="link" x1="1020" y1="260" x2="1130" y2="220"/>
+**AI & Data Science Engineer · ESTIN Bejaia 🇩🇿 · Open to AI/ML engineering roles**
 
-    <circle class="node"     cx="780"  cy="70"  r="4"/>
-    <circle class="node n2"  cx="780"  cy="170" r="4"/>
-    <circle class="node n3"  cx="780"  cy="270" r="4"/>
-    <circle class="node n4"  cx="900"  cy="40"  r="4"/>
-    <circle class="node n2"  cx="900"  cy="130" r="4"/>
-    <circle class="node n5"  cx="900"  cy="220" r="4"/>
-    <circle class="node n3"  cx="900"  cy="300" r="4"/>
-    <circle class="node n4"  cx="1020" cy="90"  r="4"/>
-    <circle class="node"     cx="1020" cy="190" r="4"/>
-    <circle class="node n5"  cx="1020" cy="260" r="4"/>
-    <circle class="node n2"  cx="1130" cy="140" r="4"/>
-    <circle class="node n3"  cx="1130" cy="220" r="4"/>
-  </g>
+<a href="mailto:nehili.hiba.business@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-nehili.hiba.business@gmail.com-22c55e?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="./CV.pdf"><img src="https://img.shields.io/badge/DOWNLOAD-CV-2447D6?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
+<a href="https://linkedin.com/in/hibanehili"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://hibounashi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7F52FF?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://www.kaggle.com/hibounashi"><img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 
-  <!-- text -->
-  <text class="title" x="70" y="150">Hiba Nehili</text>
-  <path class="bar" d="M72 178 H492" fill="none"/>
-  <text class="sub" x="72" y="222">AI &amp; DATA SCIENCE ENGINEER</text>
-  <text class="tag" x="72" y="266">&gt; fine-tuning LLMs · ML pipelines · AI platforms<tspan class="cursor">_</tspan></text>
+</div>
 
-  <!-- open to work pill -->
-  <g style="animation: rise 1.2s .8s ease-out both">
-    <rect x="72" y="292" rx="16" ry="16" width="206" height="32" fill="#052e1a" stroke="#22c55e" stroke-opacity=".6"/>
-    <circle class="node" cx="94" cy="308" r="5" style="fill:#22c55e"/>
-    <text x="110" y="313" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#86efac" letter-spacing="1.5">OPEN TO WORK</text>
-  </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1Nzc1NjIyMS1kNmY2LTRlNjQtYjI3Yi01YWNjNTg5NmVlMmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFyTccCo+jenHmB7jCLeCdcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4MWZlMjUwMC1lYmFhLTQyYTUtYWRlZi04ZTQ3MmNhODkxMWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7aZcwuo0m9EDD+ub7b+/ngAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg2xy8P4fE1hsMV/7/Ui6nOYjhlp/iSDAVCTrJpryVnd6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCeFAh8S9Dym9ESQakqS55IAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM0Fw0sOSUNZJk97X25sW4iRWIeSCgdH/fb7SHkZKdM2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRSeZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU3NzU2MjIxLWQ2ZjYtNGU2NC1iMjdiLTVhY2M1ODk2ZWUyYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJlZTBhNWIxLWNhM2QtNGQxNy1iZmQwLTk0NjljN2RkOTZjOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDbHLw/h8TWGwxX/v9SLqc5iOGWn+JIMBUJOsmmvJWd3qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgglxnMbT7O882YPE+fUJBenrDOEHLrbjz0tvSaXZ9jWBqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggp1odRA3TsXjUF1RtEOCIl4rw69n/qDtovPuCP8UyxXB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLLWd8lxnXQlyTlKDgF2NLZMQMm6MwdnOjG8niRXrBGZ0Hwq/QgXRT8x7RD/7CW0smnfdCO4kTASkP51moSY4sg=</c2pa:manifest></metadata></svg>
+<br/>
+
+## 👋 In 10 seconds
+
+I'm an AI & Data Science engineer who takes language models **from experiment to working product**: data, fine-tuning, evaluation, and the app and API around it. I'm looking for an AI/ML engineering role where the models ship to real users.
+
+| | |
+|:--|:--|
+| 🎯 **Looking for** | AI / ML Engineer · NLP / LLM Engineer · Applied ML |
+| 🧠 **Best at** | Fine-tuning language models, ML pipelines, AI platforms |
+| 🌍 **Availability** | `[Immediately / from DATE]` · `[Remote / On-site / Relocation: where]` |
+| 🗣️ **Languages** | `[Arabic · French · English — add your levels]` |
+
+<br/>
+
+## 🚀 Proof of work
+
+<!--
+FILL THESE IN. Recruiters hire on results. Use the pattern: Problem → What I built → Result.
+A real number (F1, accuracy gain, latency, rank, users) beats any adjective.
+Pin these repos on your profile in the same order.
+-->
+
+### 1 · `[Project name]` — `[one-line outcome]`
+- **Problem:** what was broken or missing, and for whom.
+- **What I built:** data → model → evaluation → deployment, in one sentence.
+- **Result:** `[metric, e.g. +X% F1 over baseline / Y ms latency / top Z% on Kaggle]`
+- **Stack:** `PyTorch` `Transformers` `Docker` · **[Repo →](https://github.com/hibounashi/REPO)** · **[Live demo →](https://)**
+
+### 2 · `[Project name]` — `[one-line outcome]`
+- **Problem:** …
+- **What I built:** …
+- **Result:** `[metric]`
+- **Stack:** `Flask` `Docker` `MySQL` · **[Repo →](https://github.com/hibounashi/REPO)**
+
+### 3 · `[Project name]` — `[one-line outcome]`
+- **Problem:** …
+- **What I built:** …
+- **Result:** `[metric]`
+- **Stack:** `scikit-learn` `Streamlit` · **[Repo →](https://github.com/hibounashi/REPO)**
+
+<br/>
+
+## 🔬 Research
+
+- **Review of ASR post-correction paradigms towards Algerian Darja** — manuscript in preparation for **ITAL 2027** (Algiers, 15–16 March 2027). Low-resource, dialectal Arabic speech-to-text is a hard, under-served problem, and it's one I'm actively working in.
+
+<br/>
+
+## 🏆 Competitions
+
+- **Kaggle:** [kaggle.com/hibounashi](https://www.kaggle.com/hibounashi) · `[best result, e.g. Top X% in COMPETITION NAME]`
+
+<br/>
+
+## 🧰 Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,flask,docker,mysql,sqlite,git,linux,bash,c,kotlin&theme=dark" alt="Tech stack"/>
+
+<sub>Also: Streamlit · Plotly · Postman · HTML/CSS</sub>
+
+</div>
+
+<br/>
+
+## 📬 Let's talk
+
+If you're hiring for an AI/ML role, email me at **[nehili.hiba.business@gmail.com](mailto:nehili.hiba.business@gmail.com)** with the role and I'll reply fast. I'm happy to do a technical screen or a take-home.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=gradient&customColorList=12,20,24&section=footer" width="100%" alt=""/>
+
+</div>
