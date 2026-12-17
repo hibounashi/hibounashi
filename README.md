@@ -2,10 +2,11 @@
 
 <img src="./assets/banner.svg" alt="Hiba Nehili — AI & Data Science Engineer, open to work" width="100%"/>
 
-**AI & Data Science Engineer · ESTIN Bejaia 🇩🇿 · Open to AI/ML engineering roles**
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=8FB4FF&center=true&vCenter=true&width=720&lines=I+take+language+models+from+experiment+to+product;Machine+Learning+%26+Deep+Learning;Fine-tuning+Language+Models;ML+Pipelines+%26+AI+Platforms;Open+to+AI%2FML+engineering+roles" alt="Typing animation"/></a>
+
+<br/>
 
 <a href="mailto:nehili.hiba.business@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-nehili.hiba.business@gmail.com-22c55e?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="./CV.pdf"><img src="https://img.shields.io/badge/DOWNLOAD-CV-2447D6?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
 <a href="https://linkedin.com/in/hibanehili"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://hibounashi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7F52FF?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="https://www.kaggle.com/hibounashi"><img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
@@ -14,66 +15,58 @@
 
 <br/>
 
-## 👋 In 10 seconds
+## ⚡ About
 
-I'm an AI & Data Science engineer who takes language models **from experiment to working product**: data, fine-tuning, evaluation, and the app and API around it. I'm looking for an AI/ML engineering role where the models ship to real users.
+Graduate **AI & Data Science Engineer** from **ESTIN, Bejaia 🇩🇿**. I enjoy the whole path a model takes: data, training, evaluation, and the app around it. I'm looking for an AI/ML engineering role where the work reaches real users.
 
-| | |
-|:--|:--|
-| 🎯 **Looking for** | AI / ML Engineer · NLP / LLM Engineer · Applied ML |
-| 🧠 **Best at** | Fine-tuning language models, ML pipelines, AI platforms |
-| 🌍 **Availability** | `[Immediately / from DATE]` · `[Remote / On-site / Relocation: where]` |
-| 🗣️ **Languages** | `[Arabic · French · English — add your levels]` |
-
-<br/>
-
-## 🚀 Proof of work
-
-<!--
-FILL THESE IN. Recruiters hire on results. Use the pattern: Problem → What I built → Result.
-A real number (F1, accuracy gain, latency, rank, users) beats any adjective.
-Pin these repos on your profile in the same order.
--->
-
-### 1 · `[Project name]` — `[one-line outcome]`
-- **Problem:** what was broken or missing, and for whom.
-- **What I built:** data → model → evaluation → deployment, in one sentence.
-- **Result:** `[metric, e.g. +X% F1 over baseline / Y ms latency / top Z% on Kaggle]`
-- **Stack:** `PyTorch` `Transformers` `Docker` · **[Repo →](https://github.com/hibounashi/REPO)** · **[Live demo →](https://)**
-
-### 2 · `[Project name]` — `[one-line outcome]`
-- **Problem:** …
-- **What I built:** …
-- **Result:** `[metric]`
-- **Stack:** `Flask` `Docker` `MySQL` · **[Repo →](https://github.com/hibounashi/REPO)**
-
-### 3 · `[Project name]` — `[one-line outcome]`
-- **Problem:** …
-- **What I built:** …
-- **Result:** `[metric]`
-- **Stack:** `scikit-learn` `Streamlit` · **[Repo →](https://github.com/hibounashi/REPO)**
+<table>
+<tr>
+<td width="25%" align="center">🧠<br/><b>Focus</b><br/><sub>Machine learning<br/>& deep learning</sub></td>
+<td width="25%" align="center">🗣️<br/><b>Specialty</b><br/><sub>Fine-tuning<br/>language models</sub></td>
+<td width="25%" align="center">🔧<br/><b>Build</b><br/><sub>ML pipelines &<br/>AI platforms</sub></td>
+<td width="25%" align="center">🏆<br/><b>Compete</b><br/><sub>ML challenges<br/>on Kaggle</sub></td>
+</tr>
+</table>
 
 <br/>
 
 ## 🔬 Research
 
-- **Review of ASR post-correction paradigms towards Algerian Darja** — manuscript in preparation for **ITAL 2027** (Algiers, 15–16 March 2027). Low-resource, dialectal Arabic speech-to-text is a hard, under-served problem, and it's one I'm actively working in.
+**Review of ASR post-correction paradigms towards Algerian Darja** — manuscript in preparation for **ITAL 2027** (Algiers, 15–16 March 2027). Dialectal, low-resource Arabic speech-to-text is a hard and under-served problem, and I'm actively working in it.
 
 <br/>
 
-## 🏆 Competitions
-
-- **Kaggle:** [kaggle.com/hibounashi](https://www.kaggle.com/hibounashi) · `[best result, e.g. Top X% in COMPETITION NAME]`
-
-<br/>
-
-## 🧰 Stack
+## 🧰 Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,flask,docker,mysql,sqlite,git,linux,bash,c,kotlin&theme=dark" alt="Tech stack"/>
+<table>
+<tr>
+<td align="center" width="170"><b>🧪 AI / ML</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy&theme=dark" alt="AI/ML"/></td>
+</tr>
+<tr>
+<td align="center"><b>🌐 Platforms & backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=flask,docker,mysql,sqlite&theme=dark" alt="Backend"/></td>
+</tr>
+<tr>
+<td align="center"><b>⚙️ Tools & languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,linux,bash,c,kotlin,html,css&theme=dark" alt="Tools"/></td>
+</tr>
+</table>
 
-<sub>Also: Streamlit · Plotly · Postman · HTML/CSS</sub>
+<sub>Also: Streamlit · Plotly · Postman</sub>
+
+</div>
+
+<br/>
+
+## 📊 On GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hibounashi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hibounashi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top languages"/>
 
 </div>
 
@@ -81,7 +74,7 @@ Pin these repos on your profile in the same order.
 
 ## 📬 Let's talk
 
-If you're hiring for an AI/ML role, email me at **[nehili.hiba.business@gmail.com](mailto:nehili.hiba.business@gmail.com)** with the role and I'll reply fast. I'm happy to do a technical screen or a take-home.
+Hiring for an AI or ML role? Email **[nehili.hiba.business@gmail.com](mailto:nehili.hiba.business@gmail.com)** — you can also find me on [LinkedIn](https://linkedin.com/in/hibanehili) and [Kaggle](https://www.kaggle.com/hibounashi).
 
 <div align="center">
 
