@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:111827,100:0D1117&amp;section=header&amp;text=Hiba%20Nehili&amp;fontSize=64&amp;fontColor=F9FAFB&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Open%20to%20Work&amp;descSize=20&amp;descAlignY=58" alt="Hiba Nehili — AI &amp; Data Science Engineer, open to work" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=1000&amp;color=8FB4FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=70&amp;lines=Hiba+Nehili;AI+%26+Data+Science+Engineer;Open+to+AI%2FML+engineering+roles" alt="Animated text: Hiba Nehili, AI &amp; Data Science Engineer, open to AI/ML engineering roles"/>
 
 <br/>
 
