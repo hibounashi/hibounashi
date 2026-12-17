@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="790" y1="42" x2="1090" y2="284" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FB4FF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <circle cx="1030" cy="155" r="155" fill="#8FB4FF" fill-opacity=".08"/>
+  <circle cx="1030" cy="155" r="112" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="1030" cy="155" r="78" stroke="#22D3EE" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M922 155h216M1030 47v216M954 79l152 152m0-152L954 231" stroke="#8FB4FF" stroke-opacity=".16"/>
+  <circle cx="1030" cy="155" r="12" fill="#22D3EE"/>
+  <path d="M78 77h58" stroke="url(#accent)" stroke-linecap="round" stroke-width="4"/>
+  <text x="76" y="126" fill="#F9FAFB" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Hiba Nehili</text>
+  <text x="79" y="174" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="24">AI &amp; Data Science Engineer</text>
+  <rect x="78" y="211" width="154" height="38" rx="19" fill="#22C55E" fill-opacity=".14" stroke="#22C55E" stroke-opacity=".65"/>
+  <circle cx="98" cy="230" r="5" fill="#4ADE80"/>
+  <text x="113" y="236" fill="#86EFAC" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1">OPEN TO WORK</text>
+</svg>

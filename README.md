@@ -1,10 +1,6 @@
 <div align="center">
 
-<h1>Hiba Nehili</h1>
-
-<p><strong>AI &amp; Data Science Engineer</strong><br/>I take language models from experiment to product</p>
-
-<p>🟢 Open to AI/ML engineering roles</p>
+<img src="./assets/banner.svg" alt="Hiba Nehili — AI & Data Science Engineer, open to work" width="100%"/>
 
 <br/>
 
