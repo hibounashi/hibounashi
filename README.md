@@ -28,11 +28,6 @@ Graduate **AI & Data Science Engineer** from **ESTIN, Bejaia 🇩🇿**. I enjoy
 
 <br/>
 
-## 🔬 Research
-
-**Review of ASR post-correction paradigms towards Algerian Darja** — manuscript in preparation for **ITAL 2027** (Algiers, 15–16 March 2027). Dialectal, low-resource Arabic speech-to-text is a hard and under-served problem, and I'm actively working in it.
-
-<br/>
 
 ## 🧰 Tech stack
 
